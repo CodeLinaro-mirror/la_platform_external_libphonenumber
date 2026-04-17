@@ -5,11 +5,12 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/google/libphonenumber"
   }
-  url {
-    type: ARCHIVE
-    value: "https://github.com/google/libphonenumber/archive/refs/tags/v8.13.16.tar.gz"
+  identifier {
+    type: "Git"
+    value: "https://github.com/google/libphonenumber.git"
+    version: "5f3d1d79faa242fb2948b714021f35b4603c86d8"
+    closest_version: "v9.0.27"
   }
-  version: "9.0.27"
   license_type: NOTICE
   last_upgrade_date {
     year: 2026
