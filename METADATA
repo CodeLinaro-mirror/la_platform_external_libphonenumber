@@ -8,13 +8,13 @@ third_party {
   identifier {
     type: "Git"
     value: "https://github.com/google/libphonenumber.git"
-    version: "5f3d1d79faa242fb2948b714021f35b4603c86d8"
-    closest_version: "v9.0.27"
+    version: "9.0.28"
+    closest_version: "9.0.28"
   }
   license_type: NOTICE
   last_upgrade_date {
     year: 2026
     month: 04
-    day: 01
+    day: 21
   }
 }
