@@ -3,7 +3,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.googlecode.libphonenumber</groupId>
   <artifactId>libphonenumber-parent</artifactId>
-  <version>9.0.10</version>
+  <version>9.0.31</version>
   <packaging>pom</packaging>
   <name>libphonenumber-parent</name>
   <url>https://github.com/google/libphonenumber/</url>
@@ -32,7 +32,7 @@
     <developerConnection>scm:git:git@github.com:googlei18n/libphonenumber.git
     </developerConnection>
     <url>https://github.com/google/libphonenumber/</url>
-    <tag>v9.0.10</tag>
+    <tag>v9.0.31</tag>
   </scm>
 
   <properties>
@@ -208,7 +208,7 @@
       </build>
     </profile>
   </profiles>
-
+  
   <!-- Until 08. Dec 2016, this pom worked with maven-release-plugin at 2.2.1
        and default SCM dependencies. On 11. Jan, 2017 that was no longer the
        case, presumably because the default SCM version changed (cannot find
