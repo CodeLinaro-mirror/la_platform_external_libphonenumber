@@ -21,8 +21,8 @@ package com.android.i18n.phonenumbers.metadata.source;
 /**
  * {@link PhoneMetadataFileNameProvider} implementation which appends key as a suffix to the
  * predefined metadata file name base.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class MultiFileModeFileNameProvider implements PhoneMetadataFileNameProvider {
 
   private final String phoneMetadataFileNamePrefix;

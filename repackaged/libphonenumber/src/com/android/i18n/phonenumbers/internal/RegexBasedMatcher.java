@@ -25,8 +25,8 @@ import java.util.regex.Pattern;
 /**
  * Implementation of the matcher API using the regular expressions in the PhoneNumberDesc
  * proto message to match numbers.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class RegexBasedMatcher implements MatcherApi {
   public static MatcherApi create() {
     return new RegexBasedMatcher();

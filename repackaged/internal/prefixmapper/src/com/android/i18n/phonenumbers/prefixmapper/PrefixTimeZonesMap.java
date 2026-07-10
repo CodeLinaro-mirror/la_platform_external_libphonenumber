@@ -32,8 +32,8 @@ import java.util.StringTokenizer;
 /**
  * A utility that maps phone number prefixes to a list of strings describing the time zones to
  * which each prefix belongs.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PrefixTimeZonesMap implements Externalizable {
   private final PhonePrefixMap phonePrefixMap = new PhonePrefixMap();
   private static final String RAW_STRING_TIMEZONES_SEPARATOR = "&";

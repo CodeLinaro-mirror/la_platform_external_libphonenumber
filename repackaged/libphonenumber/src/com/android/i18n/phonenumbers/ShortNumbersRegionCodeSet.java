@@ -24,9 +24,7 @@ package com.android.i18n.phonenumbers;
 import java.util.HashSet;
 import java.util.Set;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ShortNumbersRegionCodeSet {
   // A set of all region codes for which data is available.
   public static Set<String> getRegionCodeSet() {

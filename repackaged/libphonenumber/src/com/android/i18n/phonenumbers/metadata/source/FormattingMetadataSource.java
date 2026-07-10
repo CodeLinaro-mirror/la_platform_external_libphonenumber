@@ -19,8 +19,8 @@ package com.android.i18n.phonenumbers.metadata.source;
 
 import com.android.i18n.phonenumbers.Phonemetadata.PhoneMetadata;
 
-/** A source of formatting phone metadata. 
- * @hide This class is not part of the Android public SDK API*/
+/** A source of formatting phone metadata. */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface FormattingMetadataSource {
 
   /**

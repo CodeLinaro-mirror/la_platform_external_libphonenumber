@@ -24,9 +24,7 @@ package com.android.i18n.phonenumbers;
 import java.util.HashSet;
 import java.util.Set;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class AlternateFormatsCountryCodeSet {
   // A set of all country codes for which data is available.
   public static Set<Integer> getCountryCodeSet() {

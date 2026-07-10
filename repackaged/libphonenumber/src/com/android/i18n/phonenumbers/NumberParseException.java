@@ -19,15 +19,15 @@ package com.android.i18n.phonenumbers;
 
 /**
  * Generic exception class for errors encountered when parsing phone numbers.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 @SuppressWarnings("serial")
 public class NumberParseException extends Exception {
 
   /**
    * The reason that a string could not be interpreted as a phone number.
-   * @hide This class is not part of the Android public SDK API
    */
+  @android.annotation.Hide // This class is not part of the Android public SDK API
   public enum ErrorType {
     /**
      * The country code supplied did not belong to a supported country or non-geographical entity.

@@ -51,8 +51,8 @@ import java.util.Arrays;
  * // invoked on rawString().
  * util.parse(m.rawString(), country).equals(m.number());
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class PhoneNumberMatch {
   /** The start index into the text. */
   private final int start;

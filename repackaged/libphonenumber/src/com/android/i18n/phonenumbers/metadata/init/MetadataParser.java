@@ -31,8 +31,8 @@ import java.util.logging.Logger;
 /**
  * Exposes single method for parsing {@link InputStream} content into {@link Collection} of {@link
  * PhoneMetadata}
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class MetadataParser {
 
   private static final Logger logger = Logger.getLogger(MetadataParser.class.getName());

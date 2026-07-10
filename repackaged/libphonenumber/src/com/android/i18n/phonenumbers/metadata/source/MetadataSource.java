@@ -17,7 +17,7 @@
 
 package com.android.i18n.phonenumbers.metadata.source;
 
-/** A source of phone metadata split by different regions. 
- * @hide This class is not part of the Android public SDK API*/
+/** A source of phone metadata split by different regions. */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface MetadataSource extends RegionMetadataSource, NonGeographicalEntityMetadataSource {
 }

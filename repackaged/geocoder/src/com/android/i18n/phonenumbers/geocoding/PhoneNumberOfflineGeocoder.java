@@ -31,8 +31,8 @@ import java.util.Locale;
  * An offline geocoder which provides geographical information related to a phone number.
  *
  * @author Shaopeng Jia
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PhoneNumberOfflineGeocoder {
   private static PhoneNumberOfflineGeocoder instance = null;
   private final PrefixFileReader prefixFileReader;

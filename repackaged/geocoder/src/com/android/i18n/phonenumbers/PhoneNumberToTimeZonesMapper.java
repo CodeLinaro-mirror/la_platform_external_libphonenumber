@@ -32,8 +32,8 @@ import java.util.logging.Logger;
 
 /**
  * An offline mapper from phone numbers to time zones.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PhoneNumberToTimeZonesMapper {
   private static final String MAPPING_DATA_DIRECTORY =
       "/com/android/i18n/phonenumbers/timezones/data/";

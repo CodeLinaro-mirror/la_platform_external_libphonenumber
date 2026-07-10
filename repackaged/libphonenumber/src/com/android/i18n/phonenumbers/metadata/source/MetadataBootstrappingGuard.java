@@ -22,8 +22,8 @@ package com.android.i18n.phonenumbers.metadata.source;
  * once per metadata file.
  *
  * @param <T> needs to extend {@link MetadataContainer}
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface MetadataBootstrappingGuard<T extends MetadataContainer> {
 
   /**

@@ -39,8 +39,8 @@ import java.util.TreeSet;
  * organized by country calling code and language that the text descriptions are in.
  *
  * @author Shaopeng Jia
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class MappingFileProvider implements Externalizable {
   private int numOfEntries = 0;
   private int[] countryCallingCodes;

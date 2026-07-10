@@ -33,8 +33,8 @@ import java.util.logging.Logger;
  * A helper class doing file handling and lookup of phone number prefix mappings.
  *
  * @author Shaopeng Jia
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PrefixFileReader {
   private static final Logger logger = Logger.getLogger(PrefixFileReader.class.getName());
 

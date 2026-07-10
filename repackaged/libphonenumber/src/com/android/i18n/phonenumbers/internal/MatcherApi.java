@@ -22,8 +22,8 @@ import com.android.i18n.phonenumbers.Phonemetadata.PhoneNumberDesc;
 /**
  * Internal phonenumber matching API used to isolate the underlying implementation of the
  * matcher and allow different implementations to be swapped in easily.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface MatcherApi {
   /**
    * Returns whether the given national number (a string containing only decimal digits) matches

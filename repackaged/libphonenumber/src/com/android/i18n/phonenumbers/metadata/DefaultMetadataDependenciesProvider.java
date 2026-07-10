@@ -32,8 +32,8 @@ import com.android.i18n.phonenumbers.metadata.source.RegionMetadataSourceImpl;
 /**
  * Provides metadata init and source dependencies when metadata is stored in multi-file mode and
  * loaded as a classpath resource.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class DefaultMetadataDependenciesProvider {
 
   private static final DefaultMetadataDependenciesProvider INSTANCE = new DefaultMetadataDependenciesProvider();

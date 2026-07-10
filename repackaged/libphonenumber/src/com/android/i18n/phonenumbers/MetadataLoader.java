@@ -25,8 +25,8 @@ import java.io.InputStream;
  * <a href="http://developer.android.com/reference/android/content/res/AssetManager.html">
  * AssetManager</a>. Note that implementation owners have the responsibility to ensure this is
  * thread-safe.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface MetadataLoader {
   /**
    * Returns an input stream corresponding to the metadata to load. This method may be called

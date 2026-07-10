@@ -33,8 +33,8 @@ import com.android.i18n.phonenumbers.Phonemetadata.PhoneMetadata;
  *   <li>870 - country code assigned to the Pitcairn Islands
  *   <li>...
  * </ul>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface NonGeographicalEntityMetadataSource {
 
   /**

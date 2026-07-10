@@ -25,20 +25,14 @@ package com.android.i18n.phonenumbers;
 
 import java.io.Serializable;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Phonenumber {
   private Phonenumber() {}
-  /**
-   * @hide This class is not part of the Android public SDK API
-   */
+  @android.annotation.Hide // This class is not part of the Android public SDK API
   public static class PhoneNumber implements Serializable {
     private static final long serialVersionUID = 1L;
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
     @android.compat.annotation.UnsupportedAppUsage(implicitMember = "values()[Lcom/android/i18n/phonenumbers/Phonenumber$PhoneNumber$CountryCodeSource;")
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public enum CountryCodeSource {
       @android.compat.annotation.UnsupportedAppUsage
       FROM_NUMBER_WITH_PLUS_SIGN,

@@ -26,8 +26,8 @@ package com.android.i18n.phonenumbers.metadata.source;
  *   <li>{@link SingleFileModeFileNameProvider} for single-file metadata.
  *   <li>{@link MultiFileModeFileNameProvider} for multi-file metadata.
  * </ul>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface PhoneMetadataFileNameProvider {
 
   /**

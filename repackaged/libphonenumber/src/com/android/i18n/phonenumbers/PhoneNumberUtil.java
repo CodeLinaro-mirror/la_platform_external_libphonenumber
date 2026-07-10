@@ -54,8 +54,8 @@ import java.util.regex.Pattern;
  * CLDR two-letter region-code format. These should be in upper-case. The list of the codes
  * can be found here:
  * http://www.unicode.org/cldr/charts/30/supplemental/territory_information.html
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PhoneNumberUtil {
   private static final Logger logger = Logger.getLogger(PhoneNumberUtil.class.getName());
 
@@ -469,9 +469,9 @@ public class PhoneNumberUtil {
    *
    * Note: If you are considering storing the number in a neutral format, you are highly advised to
    * use the PhoneNumber class.
-   * @hide This class is not part of the Android public SDK API
    */
   @android.compat.annotation.UnsupportedAppUsage(implicitMember = "values()[Lcom/android/i18n/phonenumbers/PhoneNumberUtil$PhoneNumberFormat;")
+  @android.annotation.Hide // This class is not part of the Android public SDK API
   public enum PhoneNumberFormat {
     @android.compat.annotation.UnsupportedAppUsage
     E164,
@@ -485,9 +485,9 @@ public class PhoneNumberUtil {
 
   /**
    * Type of phone numbers.
-   * @hide This class is not part of the Android public SDK API
    */
   @android.compat.annotation.UnsupportedAppUsage(implicitMember = "values()[Lcom/android/i18n/phonenumbers/PhoneNumberUtil$PhoneNumberType;")
+  @android.annotation.Hide // This class is not part of the Android public SDK API
   public enum PhoneNumberType {
     @android.compat.annotation.UnsupportedAppUsage
     FIXED_LINE,
@@ -531,9 +531,9 @@ public class PhoneNumberUtil {
 
   /**
    * Types of phone number matches. See detailed description beside the isNumberMatch() method.
-   * @hide This class is not part of the Android public SDK API
    */
   @android.compat.annotation.UnsupportedAppUsage(implicitMember = "values()[Lcom/android/i18n/phonenumbers/PhoneNumberUtil$MatchType;")
+  @android.annotation.Hide // This class is not part of the Android public SDK API
   public enum MatchType {
     @android.compat.annotation.UnsupportedAppUsage
     NOT_A_NUMBER,
@@ -549,8 +549,8 @@ public class PhoneNumberUtil {
 
   /**
    * Possible outcomes when testing if a PhoneNumber is possible.
-   * @hide This class is not part of the Android public SDK API
    */
+  @android.annotation.Hide // This class is not part of the Android public SDK API
   public enum ValidationResult {
     /** The number length matches that of valid numbers for this region. */
     @android.compat.annotation.UnsupportedAppUsage
@@ -581,8 +581,8 @@ public class PhoneNumberUtil {
   /**
    * Leniency when {@linkplain PhoneNumberUtil#findNumbers finding} potential phone numbers in text
    * segments. The levels here are ordered in increasing strictness.
-   * @hide This class is not part of the Android public SDK API
    */
+  @android.annotation.Hide // This class is not part of the Android public SDK API
   public enum Leniency {
     /**
      * Phone numbers accepted are {@linkplain PhoneNumberUtil#isPossibleNumber(PhoneNumber)
@@ -1323,11 +1323,19 @@ public class PhoneNumberUtil {
   @android.compat.annotation.UnsupportedAppUsage
   public String format(PhoneNumber number, PhoneNumberFormat numberFormat) {
     if (number.getNationalNumber() == 0) {
-      // Unparseable numbers that kept their raw input just use that.
-      // This is the only case where a number can be formatted as E164 without a
-      // leading '+' symbol (but the original number wasn't parseable anyway).
+      // Unparseable numbers that kept their raw input just use that, unless default country was
+      // specified and the format is E164. In that case, we prepend the raw input with the country
+      // code
       String rawInput = number.getRawInput();
-      if (rawInput.length() > 0 || !number.hasCountryCode()) {
+      if (rawInput.length() > 0
+          && number.hasCountryCode()
+          && number.getCountryCodeSource() == CountryCodeSource.FROM_DEFAULT_COUNTRY
+          && numberFormat == PhoneNumberFormat.E164) {
+        int countryCallingCode = number.getCountryCode();
+        StringBuilder formattedNumber = new StringBuilder(rawInput);
+        prefixNumberWithCountryCallingCode(countryCallingCode, numberFormat, formattedNumber);
+        return formattedNumber.toString();
+      } else if (rawInput.length() > 0 || !number.hasCountryCode()) {
         return rawInput;
       }
     }

@@ -25,8 +25,8 @@ import java.util.logging.Logger;
 /**
  * A {@link MetadataLoader} implementation that reads phone number metadata files as classpath
  * resources.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class ClassPathResourceMetadataLoader implements MetadataLoader {
 
   private static final Logger logger =
