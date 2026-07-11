@@ -22,8 +22,8 @@ import com.android.i18n.phonenumbers.internal.GeoEntityUtility;
 
 /**
  * A source of phone metadata split by geographical regions.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface RegionMetadataSource {
 
   /**

@@ -26,9 +26,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class CountryCodeToRegionCodeMap {
   // A mapping from a country code to the region codes which denote the
   // country/region represented by that country code. In the case of multiple

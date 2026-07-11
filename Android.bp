@@ -52,6 +52,7 @@ java_library {
 
     libs: [
         "unsupportedappusage",
+        "hide-annotation-lib",
     ],
 
     sdk_version: "core_current",
@@ -79,6 +80,7 @@ java_library {
 
     libs: [
         "unsupportedappusage",
+        "hide-annotation-lib",
     ],
 
     sdk_version: "core_current",

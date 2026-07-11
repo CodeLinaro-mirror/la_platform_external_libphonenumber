@@ -35,8 +35,8 @@ import java.util.logging.Logger;
  * the geographical area the prefix covers.
  *
  * @author Shaopeng Jia
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PhonePrefixMap implements Externalizable {
   private final PhoneNumberUtil phoneUtil = PhoneNumberUtil.getInstance();
   private static final Logger logger = Logger.getLogger(PhonePrefixMap.class.getName());

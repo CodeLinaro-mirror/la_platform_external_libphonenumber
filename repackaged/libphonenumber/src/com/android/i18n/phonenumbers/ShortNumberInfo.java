@@ -42,8 +42,8 @@ import java.util.logging.Logger;
  *
  * @author Shaopeng Jia
  * @author David Yonge-Mallo
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ShortNumberInfo {
   private static final Logger logger = Logger.getLogger(ShortNumberInfo.class.getName());
 
@@ -61,8 +61,8 @@ public class ShortNumberInfo {
     REGIONS_WHERE_EMERGENCY_NUMBERS_MUST_BE_EXACT.add("NI");
   }
 
-  /** Cost categories of short numbers. 
-   * @hide This class is not part of the Android public SDK API*/
+  /** Cost categories of short numbers. */
+  @android.annotation.Hide // This class is not part of the Android public SDK API
   public enum ShortNumberCost {
     TOLL_FREE,
     STANDARD_RATE,

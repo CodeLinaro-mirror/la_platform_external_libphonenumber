@@ -25,8 +25,8 @@ import java.util.regex.Pattern;
  * LRU Cache for compiled regular expressions used by the libphonenumbers libary.
  *
  * @author Shaopeng Jia
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class RegexCache {
   private LRUCache<String, Pattern> cache;
 

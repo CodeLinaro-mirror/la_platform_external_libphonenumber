@@ -26,8 +26,8 @@ import com.android.i18n.phonenumbers.metadata.init.MetadataParser;
  *
  * <p>By default, a {@link BlockingMetadataBootstrappingGuard} will be used, but any custom
  * implementation can be injected.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class FormattingMetadataSourceImpl implements FormattingMetadataSource {
 
   private final PhoneMetadataFileNameProvider phoneMetadataFileNameProvider;

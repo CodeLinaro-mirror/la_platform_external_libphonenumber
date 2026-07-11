@@ -20,8 +20,8 @@ package com.android.i18n.phonenumbers.metadata.source;
 /**
  * {@link PhoneMetadataFileNameProvider} implementation that returns the same metadata file name for
  * each key
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class SingleFileModeFileNameProvider implements PhoneMetadataFileNameProvider {
 
   private final String phoneMetadataFileName;

@@ -38,8 +38,8 @@ import java.util.regex.Pattern;
  * <p>See the unittests for more details on how the formatter is to be used.
  *
  * @author Shaopeng Jia
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class AsYouTypeFormatter {
   private String currentOutput = "";
   private StringBuilder formattingTemplate = new StringBuilder();

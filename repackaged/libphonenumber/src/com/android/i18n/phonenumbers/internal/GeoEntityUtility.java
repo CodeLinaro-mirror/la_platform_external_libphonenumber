@@ -25,8 +25,8 @@ import java.util.List;
  * to geographical entities. For more information about geo vs. non-geo entities see {@link
  * com.android.i18n.phonenumbers.metadata.source.RegionMetadataSource} and {@link
  * com.android.i18n.phonenumbers.metadata.source.NonGeographicalEntityMetadataSource}
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class GeoEntityUtility {
 
   /** Region code with a special meaning, used to mark non-geographical entities */
